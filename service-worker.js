@@ -1,5 +1,5 @@
 // Service Worker for nez updates
-const CACHE_NAME = 'nez-updates-v3';
+const CACHE_NAME = 'nez-updates-v4';
 const urlsToCache = [
   '/',
   '/index.html',
